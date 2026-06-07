@@ -417,7 +417,11 @@ func GetModelRatio(name string) (float64, bool, string) {
 			}
 			//return 0, true, name
 		}
-		return 37.5, operation_setting.SelfUseModeEnabled, name
+		defaultRatio := 37.5
+		if operation_setting.SelfUseModeEnabled {
+			defaultRatio = 1.0
+		}
+		return defaultRatio, operation_setting.SelfUseModeEnabled, name
 	}
 	return ratio, true, name
 }
