@@ -115,6 +115,9 @@ export function getChannelTypeIcon(type: number): string {
     12: 'OpenAI', // API2GPT
     13: 'OpenAI', // AIGC2D
     9: 'OpenAI', // AILS
+
+    // OpenAI Compatible
+    58: 'OpenAI', // OpenAI Compatible
   }
 
   return TYPE_TO_ICON[type] || 'OpenAI'
